@@ -118,13 +118,7 @@ My professional portfolio for showcasing projects, development skills and contac
 <div align="center">
 
 
-## 🧊 3D Contribution Graph
 
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph" />
-
-</div>
 
 
 
