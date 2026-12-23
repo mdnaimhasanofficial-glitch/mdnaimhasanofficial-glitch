@@ -1,18 +1,44 @@
+
 # Md Naim Hasan
+### Full Stack Web Developer | React • Next.js • TypeScript • Node.js
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00D9FF,50:7B2FF7,100:FF4ECD&text=Md%20Naim%20Hasan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descAlignY=58&descSize=20" width="100%" alt="Md Naim Hasan - Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00D9FF,50:7B2FF7,100:FF4ECD&text=Md%20Naim%20Hasan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descAlignY=58&descSize=20" width="100%" alt="Md Naim Hasan"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Express.js+%7C+MongoDB;From+Ideas+to+Full+Stack+Solutions" alt="Animated developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+Real-World+Web+Applications;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Express.js+%7C+MongoDB;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG"/>
 
-<p>
-  <a href="https://studio-space-360.vercel.app/"><img src="https://img.shields.io/badge/🚀_FEATURED_PROJECT-StudioSpace-7B2FF7?style=for-the-badge" alt="Featured Project" /></a>
-  <a href="https://portfolio-chi-henna-74.vercel.app/"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-00D9FF?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/naimhasan706016/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=mdnaimhasanofficial-glitch&style=flat-square&color=7B2FF7&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://blood-bridge-client-eight.vercel.app/">
+<img src="https://img.shields.io/badge/🩸_BLOODBRIDGE-LIVE_PROJECT-8F2635?style=for-the-badge" alt="BloodBridge"/>
+</a>
+
+<a href="https://fixmateclient-steel.vercel.app/">
+<img src="https://img.shields.io/badge/🔧_FIXMATE-LIVE_PROJECT-176B68?style=for-the-badge" alt="FixMate"/>
+</a>
+
+<a href="https://studio-space-360.vercel.app/">
+<img src="https://img.shields.io/badge/🚀_STUDIOSPACE-7B2FF7?style=for-the-badge" alt="StudioSpace"/>
+</a>
+
+<br/><br/>
+
+<a href="https://portfolio-chi-henna-74.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-00D9FF?style=for-the-badge" alt="Portfolio"/>
+</a>
+
+<a href="https://www.linkedin.com/in/naimhasan706016/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:mdnaimhasan.official@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mdnaimhasanofficial-glitch&style=flat-square&color=7B2FF7&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -20,96 +46,199 @@
 
 ## 👨‍💻 About Me
 
-I'm **Md Naim Hasan**, a Full Stack Web Developer from Bangladesh, passionate about building responsive, user-friendly web applications and practical digital products.
+Hello! I'm **Md Naim Hasan**, a Full Stack Web Developer from Bangladesh, passionate about building modern, scalable and user-friendly web applications.
 
-- 🎓 Diploma graduate in Computer Science and Technology.
-- 💻 Working with React, Next.js, TypeScript and modern frontend tools.
-- ⚙️ Learning and building with Node.js, Express.js and MongoDB.
-- 🚀 Building full-stack projects with real-world use cases.
-- 🤝 Interested in junior developer roles, internships and collaboration.
-- 📚 Focused on writing cleaner code and becoming a better problem solver.
+- 🎓 Diploma Graduate in Computer Science and Technology.
+- 💻 Experienced in building applications with React, Next.js and TypeScript.
+- ⚙️ Working with Node.js, Express.js and MongoDB.
+- 🔐 Interested in authentication, authorization and backend architecture.
+- 🚀 Building practical projects that solve real-world problems.
+- 🤝 Open to Junior Developer roles, internships and collaborations.
 
-> My approach: Learn continuously, build meaningful projects, and improve with every iteration.
+**My philosophy:** Build meaningful products, understand the fundamentals, and improve with every project.
 
-## 🧰 Tech Stack
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
+### Languages
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="Languages"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript and TypeScript" />
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend"/>
 
-**Frontend Development**
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend"/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="React, Next.js, Tailwind CSS and Vite" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express.js and MongoDB" />
-
-**Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Git, GitHub, VS Code, Postman, Vercel and Netlify" />
+### Authentication & Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Tools"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 01 · StudioSpace — Full Stack Web Application
+## 🩸 01. BloodBridge — Blood Donation Management System
 
-**A studio discovery and booking platform built to make finding and booking studio spaces easier.**
+**Connecting Lives Through Every Drop.**
 
-<a href="https://studio-space-360.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="StudioSpace live demo" /></a>
-<a href="https://github.com/mdnaimhasanofficial-glitch/Studio-Space"><img src="https://img.shields.io/badge/💻_FRONTEND_CODE-181717?style=for-the-badge&logo=github" alt="StudioSpace frontend repository" /></a>
-<a href="https://github.com/mdnaimhasanofficial-glitch/Studio-Space-Server"><img src="https://img.shields.io/badge/⚙️_BACKEND_CODE-7B2FF7?style=for-the-badge&logo=github" alt="StudioSpace backend repository" /></a>
+BloodBridge is a blood donation management platform designed to connect blood donors with people who urgently need blood.
 
-**Technology:** Next.js · TypeScript · Node.js · Express.js · MongoDB
+The platform aims to make blood requests, donor discovery and donation management easier through a centralized digital system.
 
-**Project highlights**
-- Separate frontend and backend codebases.
-- Full-stack application architecture.
-- Backend API integration and database-driven functionality.
-- Deployed frontend and backend infrastructure.
+**Key Features**
+- 🔍 Search donors by blood group and location.
+- 🩸 Create and manage blood donation requests.
+- 👥 Role-based access for donors, administrators and volunteers.
+- 📊 Role-specific dashboards.
+- 🔐 Secure authentication and authorization.
+- 💳 Funding and payment integration.
+- 🤖 AI-powered chatbot assistance.
 
-### 02 · FitLog — Fitness & Workout Platform
+**Technology Stack**
+
+`Next.js` `TypeScript` `Tailwind CSS` `Shadcn UI` `Node.js` `Express.js` `MongoDB` `Mongoose` `Better Auth` `JWT`
+
+<div align="center">
+
+<a href="https://blood-bridge-client-eight.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-8F2635?style=for-the-badge" alt="Live Demo"/>
+</a>
+
+<a href="https://blood-bridge-server-rho.vercel.app/">
+<img src="https://img.shields.io/badge/⚙️_BACKEND_API-176B68?style=for-the-badge" alt="Backend API"/>
+</a>
+
+</div>
+
+---
+
+## 🔧 02. FixMate — Service Booking & Management Platform
+
+**Connecting Customers with Trusted Technicians.**
+
+FixMate is a full-stack service management platform that helps customers explore services, book appointments and connect with technicians.
+
+It also provides dedicated dashboards for administrators and technicians to manage services, bookings and operations.
+
+**Key Features**
+- 🛠️ Explore and browse available services.
+- 📅 Service booking management.
+- 👨‍🔧 Dedicated technician dashboard.
+- 👤 Customer dashboard and booking management.
+- 🛡️ Admin dashboard and management tools.
+- 🏢 Service and branch management.
+- 🔐 Role-based authentication and authorization.
+- 🔄 Integrated frontend and backend APIs.
+
+**Technology Stack**
+
+`Next.js 16` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Better Auth` `JWT`
+
+<div align="center">
+
+<a href="https://fixmateclient-steel.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-176B68?style=for-the-badge" alt="FixMate Live"/>
+</a>
+
+<a href="https://fix-mate-server-jade.vercel.app/">
+<img src="https://img.shields.io/badge/⚙️_BACKEND_API-7B2FF7?style=for-the-badge" alt="FixMate Backend"/>
+</a>
+
+</div>
+
+---
+
+## 📸 03. StudioSpace — Studio Discovery & Booking Platform
+
+A full-stack platform designed to help users discover studio spaces and manage studio bookings through a modern web application.
+
+**Key Highlights**
+- Studio discovery and booking functionality.
+- Frontend and backend in separate codebases.
+- REST API integration.
+- Database-driven application functionality.
+- Responsive user interface.
+
+**Technology Stack**
+
+`Next.js` `TypeScript` `Node.js` `Express.js` `MongoDB`
+
+<div align="center">
+
+<a href="https://studio-space-360.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-7B2FF7?style=for-the-badge" alt="StudioSpace"/>
+</a>
+
+<a href="https://github.com/mdnaimhasanofficial-glitch/Studio-Space">
+<img src="https://img.shields.io/badge/💻_FRONTEND_CODE-181717?style=for-the-badge&logo=github" alt="Frontend"/>
+</a>
+
+<a href="https://github.com/mdnaimhasanofficial-glitch/Studio-Space-Server">
+<img src="https://img.shields.io/badge/⚙️_BACKEND_CODE-181717?style=for-the-badge&logo=github" alt="Backend"/>
+</a>
+
+</div>
+
+---
+
+## 💪 04. FitLog — Fitness & Workout Platform
 
 A fitness-focused application designed to help users explore exercises and organize workout routines.
 
-<a href="https://fit-log-phi-henna.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="FitLog live demo" /></a>
+**Focus**
+- Responsive user interface.
+- Fitness content presentation.
+- User-friendly navigation.
 
-**Technology:** Next.js · TypeScript · Tailwind CSS
+**Technology Stack**
 
-**Focus:** Responsive UI, fitness content and user-friendly navigation.
+`Next.js` `TypeScript` `Tailwind CSS`
 
-### 03 · Bazar Dor — Market Price Platform
+<a href="https://fit-log-phi-henna.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="FitLog"/>
+</a>
 
-A practical project focused on making grocery and market price information easier to explore.
+---
 
-<a href="https://bazar-dor-utn4.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="Bazar Dor live demo" /></a>
+## 🛒 05. Bazar Dor — Market Price Platform
 
-**Technology:** Next.js · MongoDB · Tailwind CSS
+A practical application focused on making grocery and market price information easier to explore.
 
-**Focus:** Information-driven UI, market data and practical usability.
+**Focus**
+- Market information presentation.
+- Database-driven functionality.
+- User-friendly interface.
 
-### 04 · Dev Stack Builder — Technology Discovery
+**Technology Stack**
 
-An interactive website for presenting development tools and frameworks in a structured interface.
+`Next.js` `MongoDB` `Tailwind CSS`
 
-<a href="https://zesty-chebakia-0cf994.netlify.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="Dev Stack Builder live demo" /></a>
+<a href="https://bazar-dor-utn4.vercel.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="Bazar Dor"/>
+</a>
 
-**Technology:** React · TypeScript · Tailwind CSS · Vite
+---
 
-**Focus:** Reusable components, typed data and asynchronous data loading.
+## 💻 06. Dev Stack Builder — Technology Discovery
 
-### 05 · Personal Portfolio
+An interactive website for exploring development tools and technologies through a structured interface.
 
-My professional portfolio for showcasing projects, development skills and contact information.
+**Focus**
+- Reusable React components.
+- TypeScript-based data structures.
+- Asynchronous data loading.
 
-<a href="https://portfolio-chi-henna-74.vercel.app/"><img src="https://img.shields.io/badge/🌐_VISIT_PORTFOLIO-00D9FF?style=for-the-badge" alt="Personal portfolio" /></a>
+**Technology Stack**
 
-**Focus:** Personal branding, responsive design and project presentation.
+`React` `TypeScript` `Tailwind CSS` `Vite`
+
+<a href="https://zesty-chebakia-0cf994.netlify.app/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-00C853?style=for-the-badge" alt="Dev Stack Builder"/>
+</a>
 
 ---
 
@@ -117,33 +246,27 @@ My professional portfolio for showcasing projects, development skills and contac
 
 <div align="center">
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mdnaimhasanofficial-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
 
-
-
-
-
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mdnaimhasanofficial-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdnaimhasanofficial-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdnaimhasanofficial-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mdnaimhasanofficial-glitch&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=mdnaimhasanofficial-glitch&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🎯 Currently Learning
+## 📚 Currently Learning
 
-- React state management and application architecture.
-- Next.js rendering and production-ready patterns.
-- TypeScript and maintainable code.
-- REST API development with Express.js.
-- MongoDB queries and data modeling.
-- Authentication, authorization and protected routes.
-- Deployment, debugging and Git workflows.
+- Advanced TypeScript and type-safe application development.
+- React and Next.js application architecture.
+- RESTful API development with Express.js.
+- MongoDB and Mongoose data modeling.
+- Authentication and role-based authorization.
+- Backend architecture and scalable project structures.
+- Production deployment and debugging.
 
 ---
 
@@ -151,17 +274,28 @@ My professional portfolio for showcasing projects, development skills and contac
 
 <div align="center">
 
-<a href="https://github.com/mdnaimhasanofficial-glitch"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/naimhasan706016/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://portfolio-chi-henna-74.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:mdnaimhasan.official@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/mdnaimhasanofficial-glitch">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/naimhasan706016/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://portfolio-chi-henna-74.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="mailto:mdnaimhasan.official@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
 <br/><br/>
 
-**Open to meaningful collaborations and junior developer opportunities.**
+**Open to Junior Full Stack Developer opportunities, internships and meaningful collaborations.**
 
-*"Build with purpose. Learn with curiosity. Improve every day."*
+*Build with purpose. Learn with curiosity. Improve every day.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7B2FF7,100:FF4ECD&height=120&section=footer" width="100%" alt="Colorful animated-style footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7B2FF7,100:FF4ECD&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
